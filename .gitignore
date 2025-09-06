@@ -1,4 +1,8 @@
-target/
+# Build output
+/target/
+subhana/target/
+
+# Maven
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
@@ -6,12 +10,60 @@ pom.xml.next
 release.properties
 dependency-reduced-pom.xml
 buildNumber.properties
+.mvn/
 .mvn/timing.properties
-# https://github.com/takari/maven-wrapper#usage-without-binary-jar
 .mvn/wrapper/maven-wrapper.jar
 
-# Eclipse m2e generated files
-# Eclipse Core
+# IDE files
 .project
-# JDT-specific (Eclipse Java Development Tools)
 .classpath
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Test reports
+surefire-reports/
+jacoco.exec
+*.dumpstream
+
+# Allure reports
+allure-results/
+allure-report/
+
+# Screenshots
+screenshorts/
+
+# Security scan
+dependency-check-report.*
+
+# SBOM
+bom.xml
+bom.json
+cyclonedx-report.*
+
+# Code quality
+checkstyle-report.*
+pmd.xml
+spotbugs.xml
+
+# Misc
+*.swp
+*.swo
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor lock and backup files
+*.LCK*
+*~

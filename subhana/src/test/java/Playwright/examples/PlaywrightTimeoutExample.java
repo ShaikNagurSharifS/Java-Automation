@@ -1,15 +1,13 @@
 package Playwright.examples;
 
-import java.time.Duration;
-
 import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.TimeoutError;
 import com.microsoft.playwright.options.LoadState;
-
 import exceptions.playwright.PlaywrightTimeoutException;
 import exceptions.playwright.PlaywrightWaitException;
 import exceptions.utils.ExceptionHandler;
+import java.time.Duration;
 
 public class PlaywrightTimeoutExample {
     private final Page page;
@@ -50,7 +48,8 @@ public class PlaywrightTimeoutExample {
         while (true) {
             long start = System.currentTimeMillis();
             try {
-                page.waitForLoadState(LoadState.NETWORKIDLE,
+                page.waitForLoadState(
+                        LoadState.NETWORKIDLE,
                         new Page.WaitForLoadStateOptions().setTimeout(timeout.toMillis()));
                 return; // success
             } catch (TimeoutError e) {

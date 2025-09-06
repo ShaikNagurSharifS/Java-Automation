@@ -2,7 +2,6 @@ package exceptions.playwright;
 
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.Page;
-
 import exceptions.core.BrowserException;
 
 public class PlaywrightBrowserException extends BrowserException {
@@ -10,15 +9,20 @@ public class PlaywrightBrowserException extends BrowserException {
     private final Browser browser;
     private final Page page;
 
-    public PlaywrightBrowserException(String message, String browserName, String browserVersion,
-            Browser browser, Page page) {
+    public PlaywrightBrowserException(
+            String message, String browserName, String browserVersion, Browser browser, Page page) {
         super(message, browserName, browserVersion);
         this.browser = browser;
         this.page = page;
     }
 
-    public PlaywrightBrowserException(String message, String browserName, String browserVersion,
-            Browser browser, Page page, Throwable cause) {
+    public PlaywrightBrowserException(
+            String message,
+            String browserName,
+            String browserVersion,
+            Browser browser,
+            Page page,
+            Throwable cause) {
         super(message, browserName, browserVersion, cause);
         this.browser = browser;
         this.page = page;
