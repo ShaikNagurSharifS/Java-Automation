@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Subhana Suite" parallel="tests" thread-count="2">
+    <listeners>
+        <!-- Add custom listeners here (reporting, retry, etc.) -->
+    </listeners>
+
+    <test name="Unit Tests">
+        <groups>
+            <run>
+                <include name="unit" />
+            </run>
+        </groups>
+        <classes>
+            <!-- Add fully-qualified test classes or use package scanning via build tool -->
+        </classes>
+    </test>
+
+    <test name="Integration Tests">
+        <groups>
+            <run>
+                <include name="integration" />
+            </run>
+        </groups>
+        <classes>
+            <!-- integration tests -->
+        </classes>
+    </test>
+
+</suite>
