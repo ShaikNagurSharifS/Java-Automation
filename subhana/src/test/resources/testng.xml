@@ -2,6 +2,7 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Subhana Suite" parallel="tests" thread-count="2">
     <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg" />
         <!-- Add custom listeners here (reporting, retry, etc.) -->
     </listeners>
 
